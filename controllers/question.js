@@ -34,7 +34,7 @@ async function getQuestions(req, res) {
         const limit = parseInt(req.query.limit) || 5;
 
         const response = await axios.get(
-            `https://opentdb.com/api.php?amount=${limit}&difficulty=${difficulty}&type=multiple&category=18`
+            `https://opentdb.com/api.php?amount=${limit}&difficulty=${difficulty}&type=multiple&category=13`
         );
 
         return res.json(formatQuestions(response.data.results));
